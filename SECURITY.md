@@ -1,6 +1,6 @@
 # Security policy
 
-セキュリティ上の問題や個人情報の混入は、[GitHubの非公開脆弱性報告](https://github.com/fuji-kai-keiba/higgsfield-cm-mcp/security/advisories/new) へ知らせてください。GitHubへのログインが必要です。公開IssueやPRには問題の詳細・認証情報を書かないでください。
+セキュリティ上の問題や個人情報の混入は、[GitHubの非公開脆弱性報告](https://github.com/SHOGO391/higgsfield-cm-mcp/security/advisories/new) へ知らせてください。GitHubへのログインが必要です。公開IssueやPRには問題の詳細・認証情報を書かないでください。
 
 報告は日本語・英語のどちらでも構いません。影響するコミット、環境、問題の概要、架空のデータによる再現手順を記載してください。非公開の窓口にも実際のAPIキー、個人情報、私的な制作素材は添付しないでください。窓口が利用できない場合は、詳細を含めず「非公開の連絡方法が必要」とだけIssueで知らせてください。
 
